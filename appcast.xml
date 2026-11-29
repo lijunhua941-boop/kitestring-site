@@ -23,6 +23,20 @@
     <description>Updates for Kitestring for Mac</description>
     <language>en</language>
     <item>
+      <title>Version 0.18.1</title>
+      <pubDate>Sun, 29 Nov 2026 09:27:41 +0000</pubDate>
+      <!-- CFBundleVersion (build number) decides ordering; CFBundleShortVersionString is what users see. -->
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.18.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://lijunhua941-boop.github.io/kitestring-site/download/</sparkle:releaseNotesLink>
+      <enclosure
+        url="https://github.com/lijunhua941-boop/kitestring-site/releases/download/mac-0.18.1-26/Kitestring-0.18.1-26.dmg"
+        length="57118758"
+        type="application/octet-stream"
+        sparkle:edSignature="wr4qm5zjEri3ZBAEl80Lkeek+8odG1PtotCJJGQSu1mZ63Ys8YS+GtuhYx89TTp6P3AlYRiI5MtMgXyEwA8ODg=="/>
+    </item>
+    <item>
       <title>Version 0.16.8</title>
       <pubDate>Fri, 20 Nov 2026 16:20:36 +0000</pubDate>
       <!-- CFBundleVersion (build number) decides ordering; CFBundleShortVersionString is what users see. -->
