@@ -272,7 +272,11 @@ Tell the user, in their language:
   (removes the helper files and the iPhone's authorized key; exit 5 means the key could not be
   removed and the message says what to do), then `brew uninstall --cask kitestring` or drag the
   app to the Trash.
-- Where help is: `https://lijunhua941-boop.github.io/kitestring-site/support/`, `lijunhua941@gmail.com`.
+- Help is available at <https://lijunhua941-boop.github.io/kitestring-site/support/>.
 
 Do not run anything after the report. Do not change shell profiles, login items, firewall,
 sshd or Tailscale settings, and do not delete files you did not create in this run.
+
+## Optional tools after pairing
+
+The signed app is sufficient for normal use. Only when the user asks for additional tools, show the [source release](https://github.com/lijunhua941-boop/kitestring-mac/releases/tag/mac-0.36.2-64) and the [Claude Code and Codex setup guide](https://github.com/lijunhua941-boop/kitestring-mac/blob/mac-0.36.2-64/docs/AGENTS.md). Review the installer in the downloaded folder. Start with a dry run for the chosen client. Do not register an MCP server, change SSH settings, grant access to another Mac or enable a share as part of the standard installation. [Multi-Mac setup](https://github.com/lijunhua941-boop/kitestring-mac/blob/mac-0.36.2-64/docs/MULTI_MAC.md) is separate. Never paste machine details into a public issue.
